@@ -1,0 +1,14 @@
+correos.es
+dgt.es
+dgt.gob.es
+agenciatributaria.es
+agenciatributaria.gob.es
+seg-social.es
+seg-social.gob.es
+sepe.es
+sepe.gob.es
+policia.es
+guardiacivil.es
+renfe.com
+aena.es
+incibe.es

@@ -1,0 +1,12 @@
+com
+net
+org
+info
+top
+online
+shop
+site
+xyz
+cat
+eu
+es

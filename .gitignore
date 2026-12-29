@@ -1,0 +1,7 @@
+# Datos con nombres de dominios: no se publican
+datos/
+resultados/
+oficiales.txt
+# Capturas: solo se publica el resumen
+capturas/*
+!capturas/resumen.png
